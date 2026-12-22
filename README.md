@@ -26,7 +26,7 @@ This dashboard summarises Amazon India order data so that a sales or operations 
 - Cancellation Rate % = Cancelled orders / Total orders (5.00%)
 
 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](IMG-20261222-WA0002.jpg)
 
 6. Key findings
 - Electronics & Mobiles gives 79.3% of sales (₹12.36 Cr) from 30.5% of orders.
